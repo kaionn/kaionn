@@ -185,7 +185,6 @@
 5. 💪 Opened PR [#14](https://github.com/kaionn/tech-news-daily/pull/14) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
 6. 💪 Opened PR [#12](https://github.com/kaionn/kaionn.github.io/pull/12) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
 7. 💪 Opened PR [#5](https://github.com/kaionn/mogumogu-checker/pull/5) in [kaionn/mogumogu-checker](https://github.com/kaionn/mogumogu-checker)
-8. 💪 Opened PR [#10](https://github.com/kaionn/kaionn.github.io/pull/10) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
 <!--END_SECTION:activity-->
 
 ---
