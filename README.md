@@ -178,12 +178,9 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ⬆️ Pushed to [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-2. ⬆️ Pushed to [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
-3. 💪 Opened PR [#13](https://github.com/kaionn/kaionn.github.io/pull/13) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-4. 💪 Opened PR [#14](https://github.com/kaionn/tech-news-daily/pull/14) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
-5. 💪 Opened PR [#12](https://github.com/kaionn/kaionn.github.io/pull/12) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-6. 💪 Opened PR [#5](https://github.com/kaionn/mogumogu-checker/pull/5) in [kaionn/mogumogu-checker](https://github.com/kaionn/mogumogu-checker)
+1. 💪 Opened PR [#13](https://github.com/kaionn/kaionn.github.io/pull/13) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
+2. 💪 Opened PR [#14](https://github.com/kaionn/tech-news-daily/pull/14) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
+3. 💪 Opened PR [#12](https://github.com/kaionn/kaionn.github.io/pull/12) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
 <!--END_SECTION:activity-->
 
 ---
