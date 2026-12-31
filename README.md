@@ -178,14 +178,14 @@
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5](https://github.com/kaionn/tech-learning-daily/pull/5) in [kaionn/tech-learning-daily](https://github.com/kaionn/tech-learning-daily)
-2. 💪 Opened PR [#1](https://github.com/kaionn/sre-study/pull/1) in [kaionn/sre-study](https://github.com/kaionn/sre-study)
-3. ⬆️ Pushed to [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-4. 💪 Opened PR [#19](https://github.com/kaionn/kaionn.github.io/pull/19) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-5. 💪 Opened PR [#4](https://github.com/kaionn/tech-learning-daily/pull/4) in [kaionn/tech-learning-daily](https://github.com/kaionn/tech-learning-daily)
-6. 💪 Opened PR [#15](https://github.com/kaionn/tech-news-daily/pull/15) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
-7. 💪 Opened PR [#13](https://github.com/kaionn/kaionn.github.io/pull/13) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
-8. 💪 Opened PR [#14](https://github.com/kaionn/tech-news-daily/pull/14) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
+1. ⬆️ Pushed to [kaionn/tech-learning-daily](https://github.com/kaionn/tech-learning-daily)
+2. 💪 Opened PR [#5](https://github.com/kaionn/tech-learning-daily/pull/5) in [kaionn/tech-learning-daily](https://github.com/kaionn/tech-learning-daily)
+3. 💪 Opened PR [#1](https://github.com/kaionn/sre-study/pull/1) in [kaionn/sre-study](https://github.com/kaionn/sre-study)
+4. ⬆️ Pushed to [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
+5. 💪 Opened PR [#19](https://github.com/kaionn/kaionn.github.io/pull/19) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
+6. 💪 Opened PR [#4](https://github.com/kaionn/tech-learning-daily/pull/4) in [kaionn/tech-learning-daily](https://github.com/kaionn/tech-learning-daily)
+7. 💪 Opened PR [#15](https://github.com/kaionn/tech-news-daily/pull/15) in [kaionn/tech-news-daily](https://github.com/kaionn/tech-news-daily)
+8. 💪 Opened PR [#13](https://github.com/kaionn/kaionn.github.io/pull/13) in [kaionn/kaionn.github.io](https://github.com/kaionn/kaionn.github.io)
 <!--END_SECTION:activity-->
 
 ---
